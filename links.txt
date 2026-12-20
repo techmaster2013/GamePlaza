@@ -1,4 +1,7 @@
+## GamePlaza has been discontinued. Please use Vexel instead.
+
 These links below are alternate links to access GamePlaza! There are currently 2 GamePlaza alternate links!
 
 1. https://gplaza.vercel.app
 2. https://bypassplaza.vercel.app
+No more links will be added due to the discontinuation of GamePlaza.
